@@ -4,7 +4,7 @@ Contador de calorias, nutrientes e água que pode ser instalado no celular como 
 
 - Conta local com questionário guiado e meta diária (equação de Mifflin-St Jeor)
 - Alimentos filtrados pelo perfil de saúde (alergias, restrições e dieta)
-- Busca com alimentos de referência, redes de fast food e Open Food Facts
+- Busca com quase 500 alimentos de referência (TACO e USDA), redes de fast food e Open Food Facts
 - Leitura da tabela nutricional por foto (OCR com Tesseract.js, no navegador)
 - Dados guardados no próprio aparelho, sem servidor
 
